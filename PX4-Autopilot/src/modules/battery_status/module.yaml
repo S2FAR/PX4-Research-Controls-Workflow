@@ -3,6 +3,44 @@ __max_num_config_instances: &max_num_config_instances 2
 module_name: battery_status
 
 parameters:
+    - group: Custom Controls Workflow
+      definitions:
+        YOUR_VECT_${i}:
+            description:
+                short: custom vector
+                long: custom vector with float elements
+            
+            type: float
+            decimal: 2
+            num_instances: 2
+            instance_start: 1
+            default: [0.1, 0.2]
+
+        SMIX_${i}:
+            description:
+                short: servo mixer vector
+                long: servo mixer vector, contains signs for control surface deflection directions
+
+            type: float
+            decimal: 2
+            num_instances: 6
+            instance_start: 1
+            default: [-1 -1 1 1 -1 1]
+        YOUR_FLOAT:
+            description:
+                short: float parameter
+                long: example parameter with type float
+
+            type: float
+            default: 0.5
+
+        YOUR_INT:
+            description:
+                short: int32 parameter
+                long: example parameter with type int32
+            
+            type: int32
+            default: 1
     - group: Battery Calibration
       definitions:
         BAT${i}_V_DIV:
