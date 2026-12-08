@@ -30,10 +30,10 @@ airspeed_selector start
 # mc_pos_control start vtol
 # mc_hover_thrust_estimator start
 
-if param greater -s MC_AT_EN 0
-then
-	# mc_autotune_attitude_control start
-fi
+# if param greater -s MC_AT_EN 0
+# then
+# 	mc_autotune_attitude_control start
+# fi
 
 # fw_rate_control start vtol
 # fw_att_control start vtol
