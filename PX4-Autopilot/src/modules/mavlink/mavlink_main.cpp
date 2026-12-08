@@ -1488,7 +1488,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 
 	switch (_mode) {
 	case MAVLINK_MODE_NORMAL:
-		configure_stream_local("DEBUG_FLOAT_ARRAY", 50.0f);
+		configure_stream_local("DEBUG_FLOAT_ARRAY", unlimited_rate);
 		configure_stream_local("SIMULINK_INBOUND", 20.0f);
 		configure_stream_local("SIMULINK_OUTBOUND", 20.0f);
 		configure_stream_local("DEBUG_VECT", 25.0f);
@@ -1546,6 +1546,7 @@ Mavlink::configure_streams_to_default(const char *configure_single_stream)
 
 	case MAVLINK_MODE_ONBOARD:
 		// Note: streams requiring low latency come first
+		configure_stream_local("DEBUG_FLOAT_ARRAY", unlimited_rate);
 		configure_stream_local("TIMESYNC", 10.0f);
 		configure_stream_local("CAMERA_TRIGGER", unlimited_rate);
 		configure_stream_local("HIGHRES_IMU", 50.0f);
