@@ -131,16 +131,16 @@ void LoggedTopics::add_default_topics()
 	add_topic("wind", 1000);
 
 	//get all the debug instances used for simulink:
-	int32_t sm_log_delay_ms = 20;
-	add_topic("debug_array", sm_log_delay_ms);
-	add_topic("debug_vect", sm_log_delay_ms);
-	add_topic("simulink_inbound", sm_log_delay_ms);
-	add_topic("simulink_outbound", sm_log_delay_ms);
-	add_topic("simulink_outbound_1", sm_log_delay_ms);
-	add_topic("simulink_outbound_2", sm_log_delay_ms);
-	add_topic("simulink_outbound_3", sm_log_delay_ms);
-	add_topic("simulink_inbound_ctrl", sm_log_delay_ms);
-	add_topic("simulink_guidance", sm_log_delay_ms);
+	// int32_t sm_log_delay_ms = 20;
+	add_topic("debug_array");
+	add_topic("debug_vect");
+	add_topic("simulink_inbound");
+	add_topic("simulink_outbound");
+	add_topic("simulink_outbound_1");
+	add_topic("simulink_outbound_2");
+	add_topic("simulink_outbound_3");
+	add_topic("simulink_inbound_ctrl");
+	add_topic("simulink_guidance");
 
 	// multi topics
 	add_optional_topic_multi("actuator_outputs", 100, 3);
